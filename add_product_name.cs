@@ -1,4 +1,5 @@
-﻿using System;
+﻿//add new product name
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;

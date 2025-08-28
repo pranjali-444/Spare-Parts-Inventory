@@ -1,4 +1,5 @@
-﻿using System;
+﻿//landing page
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -138,6 +139,11 @@ namespace Spare_Parts_Inventory
         {
             sales ss = new sales();
             ss.Show();
+        }
+
+        private void MDIParent1_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

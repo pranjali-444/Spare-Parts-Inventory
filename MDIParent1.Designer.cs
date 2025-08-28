@@ -34,18 +34,18 @@
             this.addNewUserToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.unitToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addUnitToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.productToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addProductNameToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.purchaseProductToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.salesProductToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.dealerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.dealerInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.statusStrip = new System.Windows.Forms.StatusStrip();
             this.toolStripStatusLabel = new System.Windows.Forms.ToolStripStatusLabel();
             this.toolTip = new System.Windows.Forms.ToolTip(this.components);
-            this.productToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.addProductNameToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.dealerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.dealerInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.purchaseProductToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.salesProductToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
             this.menuStrip.SuspendLayout();
             this.statusStrip.SuspendLayout();
             this.panel1.SuspendLayout();
@@ -94,6 +94,52 @@
             this.addUnitToolStripMenuItem.Text = "Add Unit";
             this.addUnitToolStripMenuItem.Click += new System.EventHandler(this.addUnitToolStripMenuItem_Click);
             // 
+            // productToolStripMenuItem
+            // 
+            this.productToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.addProductNameToolStripMenuItem,
+            this.purchaseProductToolStripMenuItem,
+            this.salesProductToolStripMenuItem});
+            this.productToolStripMenuItem.Name = "productToolStripMenuItem";
+            this.productToolStripMenuItem.Size = new System.Drawing.Size(61, 20);
+            this.productToolStripMenuItem.Text = "Product";
+            // 
+            // addProductNameToolStripMenuItem
+            // 
+            this.addProductNameToolStripMenuItem.Name = "addProductNameToolStripMenuItem";
+            this.addProductNameToolStripMenuItem.Size = new System.Drawing.Size(176, 22);
+            this.addProductNameToolStripMenuItem.Text = "Add Product Name";
+            this.addProductNameToolStripMenuItem.Click += new System.EventHandler(this.addProductNameToolStripMenuItem_Click);
+            // 
+            // purchaseProductToolStripMenuItem
+            // 
+            this.purchaseProductToolStripMenuItem.Name = "purchaseProductToolStripMenuItem";
+            this.purchaseProductToolStripMenuItem.Size = new System.Drawing.Size(176, 22);
+            this.purchaseProductToolStripMenuItem.Text = "Purchase Product";
+            this.purchaseProductToolStripMenuItem.Click += new System.EventHandler(this.purchaseProductToolStripMenuItem_Click);
+            // 
+            // salesProductToolStripMenuItem
+            // 
+            this.salesProductToolStripMenuItem.Name = "salesProductToolStripMenuItem";
+            this.salesProductToolStripMenuItem.Size = new System.Drawing.Size(176, 22);
+            this.salesProductToolStripMenuItem.Text = "Sales Product";
+            this.salesProductToolStripMenuItem.Click += new System.EventHandler(this.salesProductToolStripMenuItem_Click);
+            // 
+            // dealerToolStripMenuItem
+            // 
+            this.dealerToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.dealerInformationToolStripMenuItem});
+            this.dealerToolStripMenuItem.Name = "dealerToolStripMenuItem";
+            this.dealerToolStripMenuItem.Size = new System.Drawing.Size(52, 20);
+            this.dealerToolStripMenuItem.Text = "Dealer";
+            // 
+            // dealerInformationToolStripMenuItem
+            // 
+            this.dealerInformationToolStripMenuItem.Name = "dealerInformationToolStripMenuItem";
+            this.dealerInformationToolStripMenuItem.Size = new System.Drawing.Size(173, 22);
+            this.dealerInformationToolStripMenuItem.Text = "Dealer Information";
+            this.dealerInformationToolStripMenuItem.Click += new System.EventHandler(this.dealerInformationToolStripMenuItem_Click);
+            // 
             // statusStrip
             // 
             this.statusStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
@@ -110,52 +156,6 @@
             this.toolStripStatusLabel.Size = new System.Drawing.Size(39, 17);
             this.toolStripStatusLabel.Text = "Status";
             // 
-            // productToolStripMenuItem
-            // 
-            this.productToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.addProductNameToolStripMenuItem,
-            this.purchaseProductToolStripMenuItem,
-            this.salesProductToolStripMenuItem});
-            this.productToolStripMenuItem.Name = "productToolStripMenuItem";
-            this.productToolStripMenuItem.Size = new System.Drawing.Size(61, 20);
-            this.productToolStripMenuItem.Text = "Product";
-            // 
-            // addProductNameToolStripMenuItem
-            // 
-            this.addProductNameToolStripMenuItem.Name = "addProductNameToolStripMenuItem";
-            this.addProductNameToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
-            this.addProductNameToolStripMenuItem.Text = "Add Product Name";
-            this.addProductNameToolStripMenuItem.Click += new System.EventHandler(this.addProductNameToolStripMenuItem_Click);
-            // 
-            // dealerToolStripMenuItem
-            // 
-            this.dealerToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.dealerInformationToolStripMenuItem});
-            this.dealerToolStripMenuItem.Name = "dealerToolStripMenuItem";
-            this.dealerToolStripMenuItem.Size = new System.Drawing.Size(52, 20);
-            this.dealerToolStripMenuItem.Text = "Dealer";
-            // 
-            // dealerInformationToolStripMenuItem
-            // 
-            this.dealerInformationToolStripMenuItem.Name = "dealerInformationToolStripMenuItem";
-            this.dealerInformationToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
-            this.dealerInformationToolStripMenuItem.Text = "Dealer Information";
-            this.dealerInformationToolStripMenuItem.Click += new System.EventHandler(this.dealerInformationToolStripMenuItem_Click);
-            // 
-            // purchaseProductToolStripMenuItem
-            // 
-            this.purchaseProductToolStripMenuItem.Name = "purchaseProductToolStripMenuItem";
-            this.purchaseProductToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
-            this.purchaseProductToolStripMenuItem.Text = "Purchase Product";
-            this.purchaseProductToolStripMenuItem.Click += new System.EventHandler(this.purchaseProductToolStripMenuItem_Click);
-            // 
-            // salesProductToolStripMenuItem
-            // 
-            this.salesProductToolStripMenuItem.Name = "salesProductToolStripMenuItem";
-            this.salesProductToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
-            this.salesProductToolStripMenuItem.Text = "Sales Product";
-            this.salesProductToolStripMenuItem.Click += new System.EventHandler(this.salesProductToolStripMenuItem_Click);
-            // 
             // panel1
             // 
             this.panel1.Controls.Add(this.label2);
@@ -164,16 +164,6 @@
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(1156, 438);
             this.panel1.TabIndex = 4;
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 50F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(392, 127);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(397, 76);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "WELCOME!";
             // 
             // label2
             // 
@@ -184,6 +174,16 @@
             this.label2.Size = new System.Drawing.Size(314, 17);
             this.label2.TabIndex = 1;
             this.label2.Text = "(Select action from the NAVIGATION BAR)";
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 50F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(392, 127);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(397, 76);
+            this.label1.TabIndex = 0;
+            this.label1.Text = "WELCOME!";
             // 
             // MDIParent1
             // 
@@ -197,6 +197,7 @@
             this.MainMenuStrip = this.menuStrip;
             this.Name = "MDIParent1";
             this.Text = "MDIParent1";
+            this.Load += new System.EventHandler(this.MDIParent1_Load);
             this.menuStrip.ResumeLayout(false);
             this.menuStrip.PerformLayout();
             this.statusStrip.ResumeLayout(false);
